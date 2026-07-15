@@ -636,6 +636,7 @@
     <li><a href="#" data-page="plans"      onclick="navigateTo('plans',this);return false;">Floor Plans</a></li>
     <li><a href="#" data-page="gallery"    onclick="navigateTo('gallery',this);return false;">Gallery</a></li>
     <li><a href="#" data-page="location"   onclick="navigateTo('location',this);return false;">Location</a></li>
+    <li><a href="#" data-page="partners"   onclick="navigateTo('partners',this);return false;">Channel Partners</a></li>
     <li><a href="#" data-page="contact"    onclick="navigateTo('contact',this);return false;">Contact</a></li>
   </ul>
   <div class="hamburger" id="hamburger" onclick="toggleMenu()">
@@ -651,6 +652,7 @@
   <a href="#" onclick="navigateTo('plans',this);toggleMenu();return false;">Floor Plans</a>
   <a href="#" onclick="navigateTo('gallery',this);toggleMenu();return false;">Gallery</a>
   <a href="#" onclick="navigateTo('location',this);toggleMenu();return false;">Location</a>
+  <a href="#" onclick="navigateTo('partners',this);toggleMenu();return false;">Channel Partners</a>
   <a href="#" onclick="navigateTo('contact',this);toggleMenu();return false;">Contact</a>
 </div>
 
@@ -1157,6 +1159,161 @@
 </div>
 
 <!-- ═══════════════════════════════════════════ -->
+<!-- PAGE: CHANNEL PARTNERS -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-partners">
+  <div class="inner-page">
+    <!-- PARTNERS HERO BANNER -->
+    <div style="position:relative;height:55vh;min-height:360px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;">
+      <img src="images/highlight-banner.jpeg"
+           style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center"
+           alt="" />
+      <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.55) 100%)"></div>
+      <div style="position:relative;z-index:2;padding:0 5vw">
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Partner With Us</span>
+        <h1 style="font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1.15" class="reveal reveal-delay-1">
+          Grow Together <em style="color:var(--gold-light)">with Orchid IVY</em>
+        </h1>
+        <p class="reveal reveal-delay-2" style="margin:1.2rem auto 0;max-width:560px;color:rgba(255,255,255,0.7);font-family:'Helvetica Neue',sans-serif;font-size:0.95rem;line-height:1.7">
+          Join our exclusive channel partner network and earn industry-leading commissions on luxury apartment sales in Sector 51, Gurugram.
+        </p>
+        <div style="margin-top:2rem" class="reveal reveal-delay-3">
+          <a href="#" class="btn-primary" onclick="document.getElementById('partner-form').scrollIntoView({behavior:'smooth'});return false;">Register Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY PARTNER WITH US -->
+    <div style="text-align:center;padding:5rem 5vw 1rem">
+      <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Why Partner With Us</span>
+      <h2 style="font-size:clamp(1.8rem,3.5vw,3rem);font-weight:300" class="reveal reveal-delay-1">
+        Reasons Partners <em style="color:var(--gold-light)">Trust Orchid IVY</em>
+      </h2>
+    </div>
+    <div class="highlights-grid">
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">📜</div>
+        <div class="highlight-title">RERA Certified Project</div>
+        <div class="highlight-desc">Full legal compliance — your clients buy with complete confidence.</div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon">📍</div>
+        <div class="highlight-title">Premium Location</div>
+        <div class="highlight-desc">Sector 51, Gurugram — one of Haryana's most sought-after addresses.</div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-2">
+        <div class="highlight-icon">☎️</div>
+        <div class="highlight-title">24/7 Partner Helpline</div>
+        <div class="highlight-desc">We're always a call away to support your client queries.</div>
+      </div>
+    </div>
+
+    <!-- BENEFITS THAT SET US APART -->
+    <div style="background:#060606;padding:5rem 8vw;margin-top:3rem">
+      <div style="max-width:900px;margin:0 auto;text-align:center">
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Benefits That Set Us Apart</span>
+        <h2 style="font-size:clamp(1.8rem,3.5vw,3rem);font-weight:300;margin-bottom:3rem" class="reveal reveal-delay-1">
+          Everything You Need <em style="color:var(--gold-light)">to Succeed</em>
+        </h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1px;background:rgba(201,168,76,0.1);max-width:1100px;margin:0 auto">
+        <div style="background:#0a0a0a;padding:2.5rem 2rem" class="reveal">
+          <div style="font-size:1.5rem;margin-bottom:1rem">📢</div>
+          <h4 style="font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;font-family:'Helvetica Neue',sans-serif;font-weight:500">Marketing Support</h4>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;font-family:'Helvetica Neue',sans-serif">Brochures, digital assets and site visit support to help you close faster.</p>
+        </div>
+        <div style="background:#0a0a0a;padding:2.5rem 2rem" class="reveal reveal-delay-1">
+          <div style="font-size:1.5rem;margin-bottom:1rem">🔑</div>
+          <h4 style="font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;font-family:'Helvetica Neue',sans-serif;font-weight:500">Exclusive Inventory Access</h4>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;font-family:'Helvetica Neue',sans-serif">Priority access to premium units before they go to the general market.</p>
+        </div>
+        <div style="background:#0a0a0a;padding:2.5rem 2rem" class="reveal reveal-delay-2">
+          <div style="font-size:1.5rem;margin-bottom:1rem">🤝</div>
+          <h4 style="font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;font-family:'Helvetica Neue',sans-serif;font-weight:500">Dedicated Support</h4>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;font-family:'Helvetica Neue',sans-serif">A dedicated partner success team to help you at every stage of the sale.</p>
+        </div>
+        <div style="background:#0a0a0a;padding:2.5rem 2rem" class="reveal reveal-delay-3">
+          <div style="font-size:1.5rem;margin-bottom:1rem">🏆</div>
+          <h4 style="font-size:0.9rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--gold);margin-bottom:0.8rem;font-family:'Helvetica Neue',sans-serif;font-weight:500">Recognition &amp; Rewards</h4>
+          <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);line-height:1.8;font-family:'Helvetica Neue',sans-serif">Top performing partners are featured and celebrated every year.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- REGISTRATION FORM -->
+    <div id="partner-form" class="contact-wrap" style="margin-top:4rem">
+      <div class="contact-info reveal">
+        <h3>Become a Channel Partner</h3>
+        <p style="color:rgba(255,255,255,0.6);font-size:0.9rem;line-height:1.8;font-family:'Helvetica Neue',sans-serif;margin:-1rem 0 2rem">Fill in your details below and our partner team will reach out within 24 hours to onboard you.</p>
+        <div class="contact-detail">
+          <div class="contact-icon">📞</div>
+          <div class="contact-detail-text">
+            <p>Phone</p>
+            <span>9310088044<br>0124-4590000</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">✉️</div>
+          <div class="contact-detail-text">
+            <p>Email</p>
+            <span>marketing@oidpl.com</span>
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon">📍</div>
+          <div class="contact-detail-text">
+            <p>Address</p>
+            <span>Sector 51 Rd, Orchid IVY,<br>Sector 51, Gurugram, Haryana 122018</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form reveal reveal-delay-2">
+        <h3>🤝 Register as Channel Partner</h3>
+        <form onsubmit="handleForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" required placeholder="Your name" />
+            </div>
+            <div class="form-group">
+              <label>Mobile Number *</label>
+              <input type="tel" required placeholder="+91 XXXXXXXXXX" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Company / Firm Name</label>
+              <input type="text" placeholder="Your agency name" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>City</label>
+            <input type="text" placeholder="Your city" />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your experience or requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%;font-size:0.75rem;padding:16px">Register Now</button>
+          <div class="form-success-msg" style="display:none;margin-top:1rem;color:var(--gold);font-family:'Helvetica Neue',sans-serif;font-size:0.85rem;text-align:center">✓ Thank you! Our team will reach out within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
+      <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
+      <p>© 2026 Orchid IVY — All Rights Reserved</p>
+      <p class="footer-rera">HRERA Reg. No. 72 of 2022 | 121 of 2022</p>
+    </footer>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
 <!-- PAGE: CONTACT -->
 <!-- ═══════════════════════════════════════════ -->
 <div class="page" id="page-contact">
@@ -1237,7 +1394,7 @@
             <textarea placeholder="Tell us about your requirements..."></textarea>
           </div>
           <button type="submit" class="btn-primary" style="width:100%;font-size:0.75rem;padding:16px">Send Message</button>
-          <div id="formSuccess" style="display:none;margin-top:1rem;color:var(--gold);font-family:'Helvetica Neue',sans-serif;font-size:0.85rem;text-align:center">✓ Thank you! We'll be in touch soon.</div>
+          <div class="form-success-msg" style="display:none;margin-top:1rem;color:var(--gold);font-family:'Helvetica Neue',sans-serif;font-size:0.85rem;text-align:center">✓ Thank you! We'll be in touch soon.</div>
         </form>
       </div>
     </div>
@@ -1391,10 +1548,11 @@
   /* ── FORM ── */
   function handleForm(e) {
     e.preventDefault();
-    document.getElementById('formSuccess').style.display = 'block';
+    const msg = e.target.querySelector('.form-success-msg');
+    msg.style.display = 'block';
     e.target.reset();
     setTimeout(() => {
-      document.getElementById('formSuccess').style.display = 'none';
+      msg.style.display = 'none';
     }, 4000);
   }
 </script>
