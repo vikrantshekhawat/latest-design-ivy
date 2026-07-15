@@ -668,9 +668,9 @@
 
   <!-- HERO CONTENT -->
   <div class="hero-content">
-    <span class="hero-tagline">Premium Residences · Sector 51, Gurugram</span>
-    <h1 class="hero-title">Building Better<br><em>Lifestyles</em></h1>
-    <p class="hero-subtitle">A perfect blend of Luxury &amp; Serenity</p>
+    <span class="hero-tagline">Premium 3 &amp; 4 BHK Residences | Sector 51, Gurugram</span>
+    <h1 class="hero-title">Where You Are<br><em>The Center</em></h1>
+    <p class="hero-subtitle">A home designed around the way your life flows</p>
     <div class="hero-cta">
       <a href="#" class="btn-primary" onclick="navigateTo('contact',this);return false;">Book a Visit</a>
       <a href="#" class="btn-outline" onclick="navigateTo('plans',this);return false;">View Floor Plans</a>
@@ -721,9 +721,9 @@
            onerror="this.src='https://orchidivyfloors.com/images/about-image-2.jpg'" alt="" />
       <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.55) 100%)"></div>
       <div style="position:relative;z-index:2;padding:0 5vw">
-        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">About Us</span>
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Introduction to Project</span>
         <h1 style="font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1.15" class="reveal reveal-delay-1">
-          A perfect blend of Luxury<br>&amp; <em style="color:var(--gold-light)">Serenity</em>
+          Life Feels Different When<br>Everything Revolves Around <em style="color:var(--gold-light)">You</em>
         </h1>
       </div>
     </div>
@@ -733,13 +733,13 @@
       <div class="about-text-col">
         <span class="section-eyebrow reveal" style="text-align:left">About The Project</span>
         <h2 style="font-size:clamp(1.6rem,3vw,2.6rem);font-weight:300;line-height:1.2;margin-bottom:1.5rem" class="reveal reveal-delay-1">
-          Orchid IVY – Reshaping<br>Living Standards &amp; <em style="color:var(--gold-light)">Lifestyles</em>
+          Some Homes Ask You to Adjust.<br>This One Has Already <em style="color:var(--gold-light)">Adjusted to You</em>
         </h2>
         <p class="reveal reveal-delay-2" style="color:rgba(255,255,255,0.68);line-height:1.9;font-weight:300;font-size:0.97rem;margin-bottom:1.2rem">
-          Located in the heart of Gurugram, Sector 51, an address that brings to you a completely new world, Orchid's most recent venture, Orchid IVY is a self-integrated and coveted residential destination.
+          Thoughtfully planned spaces. A connected neighbourhood. Everyday conveniences within easy reach.
         </p>
         <p class="reveal reveal-delay-2" style="color:rgba(255,255,255,0.68);line-height:1.9;font-weight:300;font-size:0.97rem">
-          With its futuristic design, state-of-the-art facilities and relaxing environment, Orchid IVY provides you with a definitive edge within the most integrated Community Living.
+          Because when you're at the center, life simply feels effortless.
         </p>
 
         <!-- KEY STATS -->
@@ -771,9 +771,9 @@
     <!-- SECTION 2: OUR VISION (full-width dark) -->
     <div style="background:#060606;padding:5rem 8vw;margin-top:2px">
       <div style="max-width:900px;margin:0 auto;text-align:center">
-        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Our Vision</span>
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Our Philosophy</span>
         <h2 style="font-size:clamp(1.8rem,3.5vw,3rem);font-weight:300;margin-bottom:3rem" class="reveal reveal-delay-1">
-          Built For the <em style="color:var(--gold-light)">Future You</em>
+          A Home That Puts <em style="color:var(--gold-light)">You First</em>
         </h2>
         <div class="section-line" style="margin:0 auto 3rem"></div>
       </div>
@@ -815,7 +815,7 @@
       <!-- Long vision para -->
       <div style="max-width:820px;margin:4rem auto 0;text-align:center" class="reveal">
         <p style="color:rgba(255,255,255,0.5);line-height:2;font-size:0.95rem;font-family:'Helvetica Neue',sans-serif;font-style:italic;border-left:2px solid var(--gold);padding-left:1.5rem;text-align:left">
-          "Orchid IVY is an Integrated Community with high levels of security — built keeping in mind the aspiring &amp; ambitious youth of India. We have used the latest technologies &amp; techniques to build Orchid IVY in the most modern, functional and environmentally sustainable way."
+          Every detail begins with one thought — not the building, not the amenities, but you. From spacious layouts to seamless connectivity, every experience is designed to make everyday living feel naturally complete.
         </p>
       </div>
     </div>
@@ -826,15 +826,15 @@
         <img src="https://orchidivyfloors.com/images/about-1.jpg" alt="Orchid Legacy" loading="lazy" />
       </div>
       <div class="about-text-col">
-        <span class="section-eyebrow reveal" style="text-align:left">Our Legacy</span>
+        <span class="section-eyebrow reveal" style="text-align:left">About Us</span>
         <h2 style="font-size:clamp(1.6rem,3vw,2.4rem);font-weight:300;line-height:1.25;margin-bottom:1.5rem" class="reveal reveal-delay-1">
-          40 Years of Building<br><em style="color:var(--gold-light)">Dreams &amp; Communities</em>
+          Four Decades of<br><em style="color:var(--gold-light)">People-First Design</em>
         </h2>
         <p class="reveal reveal-delay-2" style="color:rgba(255,255,255,0.68);line-height:1.9;font-weight:300;font-size:0.95rem;margin-bottom:1rem">
-          Being in the jewellery business for seven generations, establishing the foundation of Orchid 40 years back was a move out of sheer passion and the zeal to make life inspirational and luxurious for all.
+          For over four decades, Orchid has been shaping spaces that put people first.
         </p>
         <p class="reveal reveal-delay-2" style="color:rgba(255,255,255,0.68);line-height:1.9;font-weight:300;font-size:0.95rem;margin-bottom:2rem">
-          Orchid Infrastructure Developers Pvt. Ltd (OIDPL) has successfully marked its presence in the real estate industry with best-in-class, residential, commercial as well as hospitality infrastructures, offering landmarks in architectural design, accessibility, efficiency and environmental standards.
+          Driven by thoughtful design, quality craftsmanship and a vision for better living, every Orchid development is created to inspire today and endure for generations.
         </p>
         <div class="about-pillars reveal reveal-delay-3">
           <div class="pillar"><div class="pillar-dot"></div><span>Landmark Projects at Prime Locations</span></div>
@@ -861,7 +861,7 @@
     <!-- CTA -->
     <div style="background:#060606;padding:4rem 5vw;text-align:center">
       <p class="reveal" style="color:rgba(255,255,255,0.5);font-family:'Helvetica Neue',sans-serif;margin-bottom:1.5rem;font-size:0.9rem">
-        Ready to experience luxury living?
+        Come See What It Feels Like to Be at the Center
       </p>
       <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap" class="reveal reveal-delay-1">
         <a href="#" class="btn-primary" onclick="navigateTo('contact',this);return false;">Schedule a Visit</a>
@@ -870,6 +870,7 @@
     </div>
 
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <p>© 2026 Orchid IVY — Orchid Infrastructure Developers Pvt. Ltd.</p>
       <p class="footer-rera">HRERA Reg. No. 72 of 2022 | 121 of 2022 | www.haryanarera.gov.in</p>
@@ -890,56 +891,70 @@
            alt="" />
       <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.55) 100%)"></div>
       <div style="position:relative;z-index:2;padding:0 5vw">
-        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Why Orchid IVY</span>
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Amenities</span>
         <h1 style="font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1.15" class="reveal reveal-delay-1">
-          Project <em style="color:var(--gold-light)">Highlights</em>
+          Everything Designed <em style="color:var(--gold-light)">Around You</em>
         </h1>
+        <p class="reveal reveal-delay-2" style="margin-top:1rem;color:rgba(255,255,255,0.6);font-family:'Helvetica Neue',sans-serif;font-size:0.95rem;letter-spacing:0.05em">
+          to make everyday life simpler
+        </p>
       </div>
     </div>
 
     <div class="highlights-grid" style="margin-top:4rem">
       <div class="highlight-card reveal">
-        <div class="highlight-icon">🔐</div>
-        <div class="highlight-title">Biometric Entries</div>
-        <div class="highlight-desc">Controlled access with advanced biometric security for complete peace of mind.</div>
+        <div class="highlight-icon">🏘️</div>
+        <div class="highlight-title">Low-Rise Community</div>
+        <div class="highlight-desc">A low-rise community designed for privacy, space and a close-knit neighbourhood feel.</div>
       </div>
       <div class="highlight-card reveal reveal-delay-1">
-        <div class="highlight-icon">🛗</div>
-        <div class="highlight-title">1 Elevator / 4 Homes</div>
-        <div class="highlight-desc">Dedicated elevator for every 4 homes ensuring privacy and convenience.</div>
+        <div class="highlight-icon">🏡</div>
+        <div class="highlight-title">Private Terrace Space</div>
+        <div class="highlight-desc">Exclusive private terrace for each home — your own outdoor sanctuary.</div>
       </div>
       <div class="highlight-card reveal reveal-delay-2">
-        <div class="highlight-icon">🚗</div>
-        <div class="highlight-title">2 Car Parkings</div>
-        <div class="highlight-desc">Dedicated 2 car parking spaces per home with basement utility area.</div>
+        <div class="highlight-icon">📚</div>
+        <div class="highlight-title">Additional Study Room</div>
+        <div class="highlight-desc">A dedicated study room built into every home for work, learning or quiet time.</div>
       </div>
       <div class="highlight-card reveal reveal-delay-3">
-        <div class="highlight-icon">👨‍👩‍👧</div>
-        <div class="highlight-title">Staff & Utility Rooms</div>
-        <div class="highlight-desc">Dedicated staff quarters and utility rooms for comfortable modern living.</div>
-      </div>
-      <div class="highlight-card reveal">
         <div class="highlight-icon">❄️</div>
-        <div class="highlight-title">Air Conditioned Homes</div>
+        <div class="highlight-title">Air-Conditioned Homes</div>
         <div class="highlight-desc">Fully air conditioned homes for year-round comfort in every room.</div>
       </div>
-      <div class="highlight-card reveal reveal-delay-1">
+      <div class="highlight-card reveal">
         <div class="highlight-icon">🍳</div>
         <div class="highlight-title">Modular Kitchen</div>
         <div class="highlight-desc">Premium modular kitchens with utility areas designed for modern lifestyles.</div>
       </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon">🔐</div>
+        <div class="highlight-title">Biometric Access</div>
+        <div class="highlight-desc">Controlled access with advanced biometric security for complete peace of mind.</div>
+      </div>
       <div class="highlight-card reveal reveal-delay-2">
-        <div class="highlight-icon">🌿</div>
-        <div class="highlight-title">Eco-Friendly</div>
-        <div class="highlight-desc">Sustainable and eco-friendly design with green building practices.</div>
+        <div class="highlight-icon">🔋</div>
+        <div class="highlight-title">EV Charging Provision</div>
+        <div class="highlight-desc">Parking spaces equipped with EV charging provision — future ready.</div>
       </div>
       <div class="highlight-card reveal reveal-delay-3">
-        <div class="highlight-icon">🏡</div>
-        <div class="highlight-title">Private Terrace</div>
-        <div class="highlight-desc">Exclusive private terrace for each home — your own outdoor sanctuary.</div>
+        <div class="highlight-icon">📦</div>
+        <div class="highlight-title">Basement Utility Area</div>
+        <div class="highlight-desc">A dedicated utility area in the basement for every home.</div>
+      </div>
+      <div class="highlight-card reveal">
+        <div class="highlight-icon">👨‍👩‍👧</div>
+        <div class="highlight-title">Separate Staff Room</div>
+        <div class="highlight-desc">A separate staff room in the basement for comfortable modern living.</div>
+      </div>
+      <div class="highlight-card reveal reveal-delay-1">
+        <div class="highlight-icon">🚗</div>
+        <div class="highlight-title">2 Car Parkings</div>
+        <div class="highlight-desc">2 dedicated car parking spaces with every home.</div>
       </div>
     </div>
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <p>© 2026 Orchid IVY — All Rights Reserved</p>
       <p class="footer-rera">HRERA Reg. No. 72 of 2022 | 121 of 2022</p>
@@ -1008,6 +1023,7 @@
       <a href="https://orchidivyfloors.com/images/application-form.pdf" target="_blank" class="btn-outline">Application Form</a>
     </div>
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <p>© 2026 Orchid IVY — All Rights Reserved</p>
       <p class="footer-rera">HRERA Reg. No. 72 of 2022 | 121 of 2022</p>
@@ -1056,6 +1072,7 @@
       <a href="https://www.youtube.com/watch?v=gGrappTyJNM" target="_blank" class="btn-primary">▶ Watch Full Walkthrough</a>
     </div>
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <p>© 2026 Orchid IVY — All Rights Reserved</p>
     </footer>
@@ -1074,9 +1091,9 @@
            alt="" />
       <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.3) 0%,rgba(0,0,0,0.55) 100%)"></div>
       <div style="position:relative;z-index:2;padding:0 5vw">
-        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Find Us</span>
+        <span class="section-eyebrow reveal" style="display:block;margin-bottom:1rem">Location Advantage</span>
         <h1 style="font-size:clamp(2rem,5vw,4rem);font-weight:300;line-height:1.15" class="reveal reveal-delay-1">
-          Prime <em style="color:var(--gold-light)">Location</em>
+          Where Life is <em style="color:var(--gold-light)">Already Around</em>
         </h1>
       </div>
     </div>
@@ -1084,7 +1101,7 @@
     <div class="location-wrap" style="margin-top:4rem">
       <div class="map-container reveal">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3508.9936455870383!2d77.08796507550398!3d28.427905875775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d18e20c1c6867%3A0x94f77ef82bc0c6a!2sOrchid%20IVY!5e0!3m2!1sen!2sin!4v1720000000000!5m2!1sen!2sin"
+          src="https://www.google.com/maps?q=Orchid+IVY+Floors,28.4302098,77.0641238&z=16&output=embed"
           allowfullscreen loading="lazy"
           referrerpolicy="no-referrer-when-downgrade">
         </iframe>
@@ -1092,32 +1109,46 @@
       <div class="location-details">
         <span class="section-eyebrow reveal" style="text-align:left">Address</span>
         <h3 class="reveal reveal-delay-1">Sector 51,<br><span class="gold-text">Gurugram, Haryana</span></h3>
-        <p class="reveal reveal-delay-2">Sector 51 Rd, Orchid IVY,<br>Sector 51, Gurugram, Haryana 122018</p>
-        <div class="location-highlights reveal reveal-delay-3">
+        <p class="reveal reveal-delay-2">Everything that matters is already around the corner, so less time is spent commuting and more time is spent living.</p>
+        <div class="about-pillars reveal reveal-delay-3" style="margin-top:0;margin-bottom:2rem">
+          <div class="pillar"><div class="pillar-dot"></div><span>Top Schools</span></div>
+          <div class="pillar"><div class="pillar-dot"></div><span>Multi-Speciality Healthcare</span></div>
+          <div class="pillar"><div class="pillar-dot"></div><span>High-End Retail</span></div>
+          <div class="pillar"><div class="pillar-dot"></div><span>Business Districts</span></div>
+          <div class="pillar"><div class="pillar-dot"></div><span>Eateries &amp; Bars</span></div>
+          <div class="pillar"><div class="pillar-dot"></div><span>Banks</span></div>
+        </div>
+        <span class="section-eyebrow reveal" style="text-align:left">Connectivity</span>
+        <div class="location-highlights reveal reveal-delay-3" style="margin-top:1rem">
           <div class="loc-item">
-            <span class="loc-dist">5 min</span>
-            <span class="loc-name">Golf Course Road</span>
+            <span class="loc-dist" style="font-size:0.75rem">Easy Access</span>
+            <span class="loc-name">Golf Course Road, Golf Course Extension Road &amp; Southern Peripheral Road</span>
           </div>
           <div class="loc-item">
-            <span class="loc-dist">10 min</span>
-            <span class="loc-name">Huda City Centre Metro</span>
+            <span class="loc-dist" style="font-size:0.75rem">Close By</span>
+            <span class="loc-name">Udhyog Vihar &amp; DLF Cyber City</span>
           </div>
           <div class="loc-item">
-            <span class="loc-dist">12 min</span>
-            <span class="loc-name">DLF Cyber Hub</span>
+            <span class="loc-dist">6 km</span>
+            <span class="loc-name">Huda City Centre Metro Station</span>
           </div>
           <div class="loc-item">
-            <span class="loc-dist">20 min</span>
-            <span class="loc-name">IGI Airport</span>
+            <span class="loc-dist">7 km</span>
+            <span class="loc-name">Sikandarpur Metro Station</span>
           </div>
           <div class="loc-item">
-            <span class="loc-dist">30 min</span>
-            <span class="loc-name">Connaught Place, Delhi</span>
+            <span class="loc-dist">13 km</span>
+            <span class="loc-name">Gurugram Railway Station</span>
+          </div>
+          <div class="loc-item">
+            <span class="loc-dist">19 km</span>
+            <span class="loc-name">Indira Gandhi International Airport</span>
           </div>
         </div>
       </div>
     </div>
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <p>© 2026 Orchid IVY — All Rights Reserved</p>
       <p class="footer-rera">HRERA Reg. No. 72 of 2022 | 121 of 2022</p>
@@ -1211,6 +1242,7 @@
       </div>
     </div>
     <footer>
+      <p style="max-width:520px;margin:0 auto 1.5rem;font-size:0.85rem;color:rgba(255,255,255,0.45);font-family:'Helvetica Neue',sans-serif;font-weight:300;line-height:1.8;letter-spacing:0.02em">Because home should never feel like a compromise. When space, privacy, convenience and connection come together, life naturally finds its center. And so do you.</p>
       <img src="https://orchidivyfloors.com/images/logo1.png" alt="Orchid IVY" onerror="this.style.display='none'" />
       <div class="social-links">
         <a href="https://www.facebook.com/Orchidgurgaon" target="_blank">f</a>
