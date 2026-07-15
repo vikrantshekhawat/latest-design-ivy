@@ -586,6 +586,32 @@
     }
     .social-links a:hover { border-color: var(--gold); color: var(--gold); }
 
+    /* ─── PLAN LIGHTBOX ────────────────────────────────── */
+    .plan-lightbox {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(0,0,0,0.94);
+      display: flex; align-items: center; justify-content: center;
+      padding: 4vw;
+      opacity: 0; visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .plan-lightbox.open { opacity: 1; visibility: visible; }
+    .plan-lightbox img {
+      max-width: 95vw; max-height: 90vh;
+      object-fit: contain;
+      box-shadow: 0 0 60px rgba(0,0,0,0.6);
+    }
+    .plan-lightbox-close {
+      position: absolute; top: 20px; right: 28px;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      border: 1px solid rgba(255,255,255,0.3);
+      color: var(--white); font-size: 1.4rem;
+      cursor: pointer; background: rgba(0,0,0,0.4);
+      transition: border-color 0.3s, color 0.3s;
+    }
+    .plan-lightbox-close:hover { border-color: var(--gold); color: var(--gold); }
+
     /* ─── SCROLL ANIMATIONS ────────────────────────────── */
     .reveal {
       opacity: 0; transform: translateY(30px);
@@ -623,6 +649,12 @@
 
 <!-- CURTAIN -->
 <div id="curtain"></div>
+
+<!-- PLAN LIGHTBOX -->
+<div class="plan-lightbox" id="planLightbox" onclick="if(event.target===this)closePlanLightbox()">
+  <div class="plan-lightbox-close" onclick="closePlanLightbox()">&times;</div>
+  <img id="planLightboxImg" src="" alt="Full Floor Plan" />
+</div>
 
 <!-- NAV -->
 <nav id="navbar">
@@ -985,7 +1017,7 @@
 
     <div class="plans-grid" style="margin-top:4rem">
       <div class="plan-card reveal">
-        <div class="plan-img">
+        <div class="plan-img" style="cursor:zoom-in" onclick="openPlanLightbox('https://orchidivyfloors.com/images/3BHK-big.jpg')">
           <img src="https://orchidivyfloors.com/images/3BHK-floor.jpg" alt="3BHK Floor Plan" loading="lazy" />
           <span class="plan-badge">3 BHK</span>
         </div>
@@ -998,11 +1030,11 @@
             <span class="plan-feat-tag">Basement</span>
             <span class="plan-feat-tag">Private Terrace</span>
           </div>
-          <a href="https://orchidivyfloors.com/images/3BHK-big.jpg" target="_blank" class="btn-primary">View Full Plan</a>
+          <a href="#" class="btn-primary" onclick="openPlanLightbox('https://orchidivyfloors.com/images/3BHK-big.jpg');return false;">View Full Plan</a>
         </div>
       </div>
       <div class="plan-card reveal reveal-delay-2">
-        <div class="plan-img">
+        <div class="plan-img" style="cursor:zoom-in" onclick="openPlanLightbox('https://orchidivyfloors.com/images/4BHK-big.jpg')">
           <img src="https://orchidivyfloors.com/images/4BHK-floor.jpg" alt="4BHK Floor Plan" loading="lazy" />
           <span class="plan-badge">4 BHK</span>
         </div>
@@ -1015,7 +1047,7 @@
             <span class="plan-feat-tag">Basement</span>
             <span class="plan-feat-tag">Private Terrace</span>
           </div>
-          <a href="https://orchidivyfloors.com/images/4BHK-big.jpg" target="_blank" class="btn-primary">View Full Plan</a>
+          <a href="#" class="btn-primary" onclick="openPlanLightbox('https://orchidivyfloors.com/images/4BHK-big.jpg');return false;">View Full Plan</a>
         </div>
       </div>
     </div>
@@ -1535,6 +1567,20 @@
       if (pg.id !== 'page-home') navbar.classList.add('scrolled');
       setupScrollReveal(pg);
     }, { passive: true });
+  });
+
+  /* ── PLAN LIGHTBOX ── */
+  function openPlanLightbox(src) {
+    document.getElementById('planLightboxImg').src = src;
+    document.getElementById('planLightbox').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closePlanLightbox() {
+    document.getElementById('planLightbox').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closePlanLightbox();
   });
 
   /* ── MOBILE MENU ── */
