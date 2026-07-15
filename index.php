@@ -472,52 +472,7 @@
     }
     .map-container iframe {
       width: 100%; height: 100%; min-height: 450px;
-      border: none; filter: grayscale(0.7) invert(0.9) contrast(1.1);
-    }
-    .map-marker-overlay {
-      position: absolute; top: 50%; left: 50%;
-      transform: translate(-50%, -100%);
-      display: flex; flex-direction: column; align-items: center;
-      pointer-events: none; z-index: 5;
-    }
-    .map-pin-ring {
-      position: absolute; bottom: 6px; left: 50%;
-      width: 46px; height: 46px;
-      transform: translateX(-50%);
-      border-radius: 50%;
-      background: rgba(201,168,76,0.4);
-      animation: pinPulse 2s ease-out infinite;
-    }
-    @keyframes pinPulse {
-      0% { transform: translateX(-50%) scale(0.4); opacity: 0.8; }
-      100% { transform: translateX(-50%) scale(1.6); opacity: 0; }
-    }
-    .map-pin {
-      position: relative;
-      width: 30px; height: 30px;
-      background: var(--gold);
-      border-radius: 50% 50% 50% 0;
-      transform: rotate(-45deg);
-      box-shadow: 0 3px 12px rgba(0,0,0,0.6);
-    }
-    .map-pin::after {
-      content: '';
-      position: absolute; top: 50%; left: 50%;
-      width: 10px; height: 10px;
-      background: var(--dark);
-      border-radius: 50%;
-      transform: translate(-50%,-50%);
-    }
-    .map-marker-label {
-      margin-top: 10px;
-      background: var(--gold);
-      color: var(--dark);
-      font-family: 'Helvetica Neue', sans-serif;
-      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em;
-      text-transform: uppercase;
-      padding: 5px 14px;
-      white-space: nowrap;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+      border: none; filter: grayscale(0.25) invert(1) hue-rotate(180deg) contrast(0.92) brightness(0.92);
     }
     .location-details {
       background: #0d0d0d; padding: 4rem 3rem;
@@ -1185,11 +1140,6 @@
           allowfullscreen loading="lazy"
           referrerpolicy="no-referrer-when-downgrade">
         </iframe>
-        <div class="map-marker-overlay">
-          <div class="map-pin-ring"></div>
-          <div class="map-pin"></div>
-          <div class="map-marker-label">Orchid IVY Floors</div>
-        </div>
       </div>
       <div class="location-details">
         <span class="section-eyebrow reveal" style="text-align:left">Address</span>
