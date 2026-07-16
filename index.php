@@ -450,22 +450,43 @@
       </div>
     </div>
 
-    <div class="gallery-masonry" style="margin-top:4rem">
-      <div class="gallery-item reveal"><img src="images/gallery/3d%20view%20STREET%201%20AUG-edit.png" alt="3D View - Street" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-1"><img src="images/gallery/3d%20view%20STREET%201%20AUG.jpg" alt="3D View - Street" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-2"><img src="images/gallery/Balcony%20View%20copy.png" alt="Balcony View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/gallery/Balcony%20View.jpg" alt="Balcony View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-1"><img src="images/gallery/Bedroom%202.jpg" alt="Bedroom" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-2"><img src="images/gallery/Entrance%20Gate%20copyeee.png" alt="Entrance Gate" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/gallery/Entrance%20Gate.jpg" alt="Entrance Gate" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-1"><img src="images/gallery/Front%20Elevation%20View.jpg" alt="Front Elevation View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-2"><img src="images/gallery/Kids%20Bedroom.jpg" alt="Kids Bedroom" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/gallery/Living%20%26%20Diining.jpg" alt="Living & Dining" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-1"><img src="images/gallery/M%20Bedroom.jpg" alt="Master Bedroom" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-2"><img src="images/gallery/Road%20Side%20View%20color%20correction.jpg" alt="Road Side View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal"><img src="images/gallery/Road%20Side%20View-Edit.jpg" alt="Road Side View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-1"><img src="images/gallery/Road%20Side%20View.jpg" alt="Road Side View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
-      <div class="gallery-item reveal reveal-delay-2"><img src="images/gallery/Terrace%20View_With%20people.jpg" alt="Terrace View" loading="lazy" /><div class="gallery-item-overlay"></div></div>
+    <div class="gallery-slider reveal" style="margin-top:4rem">
+      <div class="gallery-slider-track" id="galleryTrack">
+        <div class="gallery-slide"><img src="images/gallery/3d%20view%20STREET%201%20AUG-edit.png" alt="3D View - Street" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">3D View — Street</div></div>
+        <div class="gallery-slide"><img src="images/gallery/3d%20view%20STREET%201%20AUG.jpg" alt="3D View - Street" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">3D View — Street</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Balcony%20View%20copy.png" alt="Balcony View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Balcony View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Balcony%20View.jpg" alt="Balcony View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Balcony View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Bedroom%202.jpg" alt="Bedroom" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Bedroom</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Entrance%20Gate%20copyeee.png" alt="Entrance Gate" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Entrance Gate</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Entrance%20Gate.jpg" alt="Entrance Gate" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Entrance Gate</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Front%20Elevation%20View.jpg" alt="Front Elevation View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Front Elevation View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Kids%20Bedroom.jpg" alt="Kids Bedroom" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Kids Bedroom</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Living%20%26%20Diining.jpg" alt="Living & Dining" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Living &amp; Dining</div></div>
+        <div class="gallery-slide"><img src="images/gallery/M%20Bedroom.jpg" alt="Master Bedroom" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Master Bedroom</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Road%20Side%20View%20color%20correction.jpg" alt="Road Side View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Road Side View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Road%20Side%20View-Edit.jpg" alt="Road Side View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Road Side View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Road%20Side%20View.jpg" alt="Road Side View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Road Side View</div></div>
+        <div class="gallery-slide"><img src="images/gallery/Terrace%20View_With%20people.jpg" alt="Terrace View" loading="lazy" onclick="openPlanLightbox(this.src)" /><div class="gallery-slide-caption">Terrace View</div></div>
+      </div>
+      <div class="gallery-arrow prev" onclick="prevGallerySlide()">&#8249;</div>
+      <div class="gallery-arrow next" onclick="nextGallerySlide()">&#8250;</div>
+    </div>
+    <div class="gallery-thumbs" id="galleryThumbs">
+      <div class="gallery-thumb active" onclick="goToGallerySlide(0)"><img src="images/gallery/3d%20view%20STREET%201%20AUG-edit.png" alt="" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(1)"><img src="images/gallery/3d%20view%20STREET%201%20AUG.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(2)"><img src="images/gallery/Balcony%20View%20copy.png" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(3)"><img src="images/gallery/Balcony%20View.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(4)"><img src="images/gallery/Bedroom%202.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(5)"><img src="images/gallery/Entrance%20Gate%20copyeee.png" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(6)"><img src="images/gallery/Entrance%20Gate.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(7)"><img src="images/gallery/Front%20Elevation%20View.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(8)"><img src="images/gallery/Kids%20Bedroom.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(9)"><img src="images/gallery/Living%20%26%20Diining.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(10)"><img src="images/gallery/M%20Bedroom.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(11)"><img src="images/gallery/Road%20Side%20View%20color%20correction.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(12)"><img src="images/gallery/Road%20Side%20View-Edit.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(13)"><img src="images/gallery/Road%20Side%20View.jpg" alt="" loading="lazy" /></div>
+      <div class="gallery-thumb" onclick="goToGallerySlide(14)"><img src="images/gallery/Terrace%20View_With%20people.jpg" alt="" loading="lazy" /></div>
     </div>
     <!-- Walkthrough CTA -->
     <div style="text-align:center;padding:2rem 0 4rem">
@@ -955,6 +976,32 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closePlanLightbox();
   });
+
+  /* ── GALLERY SLIDER ── */
+  let gallerySlideIndex = 0;
+  let galleryAutoplayTimer;
+  function goToGallerySlide(i) {
+    const track = document.getElementById('galleryTrack');
+    const n = track.children.length;
+    gallerySlideIndex = (i + n) % n;
+    track.style.transform = 'translateX(-' + (gallerySlideIndex * 100) + '%)';
+    document.querySelectorAll('#galleryThumbs .gallery-thumb').forEach((t, idx) => {
+      t.classList.toggle('active', idx === gallerySlideIndex);
+    });
+    startGalleryAutoplay();
+  }
+  function nextGallerySlide() { goToGallerySlide(gallerySlideIndex + 1); }
+  function prevGallerySlide() { goToGallerySlide(gallerySlideIndex - 1); }
+  function startGalleryAutoplay() {
+    clearInterval(galleryAutoplayTimer);
+    galleryAutoplayTimer = setInterval(nextGallerySlide, 4000);
+  }
+  const gallerySlider = document.querySelector('.gallery-slider');
+  if (gallerySlider) {
+    gallerySlider.addEventListener('mouseenter', () => clearInterval(galleryAutoplayTimer));
+    gallerySlider.addEventListener('mouseleave', startGalleryAutoplay);
+  }
+  startGalleryAutoplay();
 
   /* ── HERO VIDEO SOUND ── */
   function setMuteBtnState(muted) {
