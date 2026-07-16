@@ -60,7 +60,7 @@
 <div class="page active" id="page-home">
   <!-- VIDEO BACKGROUND -->
   <div class="hero-video-wrap">
-    <video id="heroVideo" autoplay muted loop playsinline style="filter:brightness(0.4) contrast(1.1) saturate(0.85)">
+    <video id="heroVideo" autoplay loop playsinline style="filter:brightness(0.4) contrast(1.1) saturate(0.85)">
       <source src="images/hero.mp4" type="video/mp4" />
     </video>
   </div>
@@ -950,18 +950,27 @@
   });
 
   /* ── HERO VIDEO SOUND ── */
+  function setMuteBtnState(muted) {
+    const btn = document.getElementById('heroMuteToggle');
+    btn.textContent = muted ? '🔇' : '🔊';
+    btn.title = muted ? 'Unmute video' : 'Mute video';
+  }
   function toggleHeroSound() {
     const video = document.getElementById('heroVideo');
-    const btn = document.getElementById('heroMuteToggle');
     video.muted = !video.muted;
-    if (!video.muted) {
-      btn.textContent = '🔊';
-      btn.title = 'Mute video';
-    } else {
-      btn.textContent = '🔇';
-      btn.title = 'Unmute video';
-    }
+    setMuteBtnState(video.muted);
   }
+  // Try autoplaying with sound; if the browser blocks it, fall back to muted autoplay.
+  (function initHeroSound() {
+    const video = document.getElementById('heroVideo');
+    video.play().then(() => {
+      setMuteBtnState(video.muted);
+    }).catch(() => {
+      video.muted = true;
+      setMuteBtnState(true);
+      video.play();
+    });
+  })();
 
   /* ── MOBILE MENU ── */
   function toggleMenu() {
