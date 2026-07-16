@@ -979,6 +979,21 @@
     });
   })();
 
+  // Browsers block audible autoplay before any user interaction; as soon as
+  // the visitor interacts with the page at all, turn the sound on for them
+  // instead of requiring them to find and click the mute button.
+  function unmuteHeroOnFirstInteraction() {
+    const video = document.getElementById('heroVideo');
+    if (video && video.muted) {
+      video.muted = false;
+      if (currentPage === 'home') video.play().catch(() => {});
+      setMuteBtnState(video.muted);
+    }
+  }
+  ['click', 'touchstart', 'keydown'].forEach(evt => {
+    document.addEventListener(evt, unmuteHeroOnFirstInteraction, { once: true });
+  });
+
   /* ── MOBILE MENU ── */
   function toggleMenu() {
     const h = document.getElementById('hamburger');
