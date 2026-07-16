@@ -874,6 +874,13 @@
       inPage.classList.remove('exit');
       inPage.classList.add('active');
 
+      // Pause/resume hero video so its audio doesn't keep playing off-screen
+      const heroVideo = document.getElementById('heroVideo');
+      if (heroVideo) {
+        if (outPage.id === 'page-home') heroVideo.pause();
+        if (inPage.id === 'page-home') heroVideo.play().catch(() => {});
+      }
+
       setTimeout(() => { outPage.classList.remove('exit'); }, 100);
 
       currentPage = page;
