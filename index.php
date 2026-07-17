@@ -60,7 +60,7 @@
 <div class="page active" id="page-home">
   <!-- VIDEO BACKGROUND -->
   <div class="hero-video-wrap">
-    <video id="heroVideo" autoplay loop playsinline style="filter:brightness(0.4) contrast(1.1) saturate(0.85)">
+    <video id="heroVideo" autoplay loop playsinline poster="images/about-us-page.jpeg" style="filter:brightness(0.4) contrast(1.1) saturate(0.85)">
       <source src="images/hero.mp4" type="video/mp4" />
     </video>
   </div>
